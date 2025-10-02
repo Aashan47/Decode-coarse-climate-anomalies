@@ -2,7 +2,7 @@
 
 Decode coarse climate anomalies (e.g., ERA5/ERA5‑Land) to 10 m using **geospatial foundation embeddings** + tiny decoders (ridge / MLP‑2) with tiling inference. Includes baselines (nearest/bilinear broadcast, bias‑correction + quantile mapping) and a lightweight U‑Net for comparison.
 
-> Implementation inspired by the paper *"Decoding Coarse Climate Variables to 10 m Using Geospatial Foundation Embeddings"* by Aashan Javed, Ammar Altaf. [https://doi.org/10.5281/zenodo.17171318](https://doi.org/10.5281/zenodo.17171318)
+> Implementation work of the paper *"Decoding Coarse Climate Variables to 10 m Using Geospatial Foundation Embeddings"* by Aashan Javed, Ammar Altaf. [https://doi.org/10.5281/zenodo.17171318](https://doi.org/10.5281/zenodo.17171318)
 
 ## What's inside
 
