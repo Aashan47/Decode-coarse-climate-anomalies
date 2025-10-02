@@ -1,0 +1,28 @@
+# Minimal example config for synthetic data
+data_root: examples/synthetic_region
+variable: t2m_anom
+embedding_dim: 64
+include_static: [dem, slope, aspect]  # can be empty []
+coarse_sampling: bilinear            # or 'nearest'
+
+# Training
+model: mlp            # 'ridge' | 'mlp' | 'unet'
+seed: 1337
+batch_size: 8192
+epochs: 10
+lr: 1e-3
+weight_decay: 1e-4
+hidden_size: 128
+dropout: 0.1
+early_stop_patience: 3
+
+# Tiles & IO
+tile_size: 2048
+tile_overlap: 32
+num_workers: 2
+run_dir: runs/mlp_example
+
+# Splits (months); scripts may overwrite via data_root/splits/split.json
+train_months: ["2022-09", "2022-10"]
+val_months:   ["2022-11"]
+test_months:  ["2022-12"]
