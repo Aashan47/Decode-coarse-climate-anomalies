@@ -15,7 +15,7 @@ Decode coarse climate anomalies (e.g., ERA5/ERA5‑Land) to 10 m using **geospat
 - Metrics: RMSE, MAE, Pearson r, plus slices by land cover and season.
 - Synthetic example so you can run end‑to‑end without external data.
 
-## Quickstart (synthetic demo)
+## Quickstart (synthetic data demo)
 
 ```bash
 # 1) Python 3.10+. Create venv then:
@@ -34,7 +34,7 @@ python evaluate.py --config configs/example_mlp_temp.yaml --checkpoint runs/mlp_
 python infer_tile.py --config configs/example_mlp_temp.yaml --checkpoint runs/mlp_example/best.pt --month 2022-12 --out examples/synthetic_region/outputs
 ```
 
-## Real data layout (expected)
+## Real data layout 
 
 ```
 data/
