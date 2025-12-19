@@ -4,6 +4,8 @@ Decode coarse climate anomalies (e.g., ERA5/ERA5‑Land) to 10 m using **geospat
 
 > Implementation work of the paper *"Decoding Coarse Climate Variables to 10 m Using Geospatial Foundation Embeddings"* by Aashan Javed, Ammar Altaf. [https://doi.org/10.5281/zenodo.17171318](https://doi.org/10.5281/zenodo.17171318)
 
+<img width="612" height="276" alt="image" src="https://github.com/user-attachments/assets/61e8453c-4f1b-4282-bafb-772303cc1491" />
+
 ## What's inside
 
 - Tiny decoders: Ridge (scikit‑learn) and MLP‑2 (PyTorch, GELU, dropout).
@@ -14,6 +16,7 @@ Decode coarse climate anomalies (e.g., ERA5/ERA5‑Land) to 10 m using **geospat
 - Tiled inference at 10 m with overlap stitching.
 - Metrics: RMSE, MAE, Pearson r, plus slices by land cover and season.
 - Synthetic example so you can run end‑to‑end without external data.
+![Uploading image.png…]()
 
 ## Quickstart (synthetic data demo)
 
